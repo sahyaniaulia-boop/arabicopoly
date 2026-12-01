@@ -1,0 +1,245 @@
+{
+  "questions": [
+    {
+      "id": "VII-MUF-001",
+      "grade": 7,
+      "category": "mufradat",
+      "topic": "Al-Madrasah",
+      "difficulty": "easy",
+      "questionType": "multiple_choice",
+      "question": "مَا مَعْنَى كِتَابٌ؟",
+      "instruction": "Pilih arti yang benar.",
+      "options": [
+        "Meja",
+        "Buku",
+        "Kursi",
+        "Tas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "كِتَابٌ berarti buku.",
+      "rewardXP": 10,
+      "rewardCoin": 100,
+      "audioKey": ""
+    },
+    {
+      "id": "VII-QAW-001",
+      "grade": 7,
+      "category": "qawaid",
+      "topic": "Isim",
+      "difficulty": "easy",
+      "question": "Manakah yang termasuk isim?",
+      "instruction": "Pilih satu jawaban.",
+      "options": [
+        "يَكْتُبُ",
+        "مِنْ",
+        "مَدْرَسَةٌ",
+        "ذَهَبَ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "مَدْرَسَةٌ adalah isim (kata benda).",
+      "rewardXP": 10,
+      "rewardCoin": 100,
+      "audioKey": ""
+    },
+    {
+      "id": "VII-QIR-001",
+      "grade": 7,
+      "category": "qiraah",
+      "topic": "At-Ta'aruf",
+      "difficulty": "easy",
+      "question": "أَنَا أَحْمَدُ. أَنَا طَالِبٌ. مَا اسْمُهُ؟",
+      "instruction": "Baca teks lalu jawab.",
+      "options": [
+        "أَحْمَدُ",
+        "عَلِيٌّ",
+        "حَسَنٌ",
+        "عُمَرُ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Teks menyebutkan nama أَحْمَدُ.",
+      "rewardXP": 10,
+      "rewardCoin": 100,
+      "audioKey": ""
+    },
+    {
+      "id": "VII-HIW-001",
+      "grade": 7,
+      "category": "hiwar",
+      "topic": "At-Tahiyyah",
+      "difficulty": "easy",
+      "question": "أَحْمَدُ: السَّلَامُ عَلَيْكُمْ. عَلِيٌّ: ...",
+      "instruction": "Pilih respons yang tepat.",
+      "options": [
+        "وَعَلَيْكُمُ السَّلَامُ",
+        "مَعَ السَّلَامَةِ",
+        "شُكْرًا",
+        "إِلَى اللِّقَاءِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Jawaban salam adalah وَعَلَيْكُمُ السَّلَامُ.",
+      "rewardXP": 10,
+      "rewardCoin": 100,
+      "audioKey": ""
+    },
+    {
+      "id": "VIII-MUF-001",
+      "grade": 8,
+      "category": "mufradat",
+      "topic": "Al-Mihnah",
+      "difficulty": "medium",
+      "question": "مَا مَعْنَى طَبِيْبٌ؟",
+      "instruction": "Pilih arti yang benar.",
+      "options": [
+        "Guru",
+        "Dokter",
+        "Petani",
+        "Pedagang"
+      ],
+      "correctAnswer": 1,
+      "explanation": "طَبِيْبٌ berarti dokter.",
+      "rewardXP": 20,
+      "rewardCoin": 150,
+      "audioKey": ""
+    },
+    {
+      "id": "VIII-QAW-001",
+      "grade": 8,
+      "category": "qawaid",
+      "topic": "Fi'il Mudhari",
+      "difficulty": "medium",
+      "question": "Kata يَكْتُبُ termasuk jenis fi'il apa?",
+      "instruction": "Pilih jenis kata yang benar.",
+      "options": [
+        "Fi'il madhi",
+        "Fi'il mudhari",
+        "Fi'il amr",
+        "Isim"
+      ],
+      "correctAnswer": 1,
+      "explanation": "يَكْتُبُ menunjukkan pekerjaan yang sedang/akan dilakukan.",
+      "rewardXP": 20,
+      "rewardCoin": 150,
+      "audioKey": ""
+    },
+    {
+      "id": "VIII-QIR-001",
+      "grade": 8,
+      "category": "qiraah",
+      "topic": "Al-Usrah",
+      "difficulty": "medium",
+      "question": "أَبِي مُدَرِّسٌ وَأُمِّي طَبِيْبَةٌ. مَا مِهْنَةُ الْأُمِّ؟",
+      "instruction": "Baca teks dan temukan informasi.",
+      "options": [
+        "Guru",
+        "Dokter",
+        "Perawat",
+        "Pedagang"
+      ],
+      "correctAnswer": 1,
+      "explanation": "طَبِيْبَةٌ berarti dokter perempuan.",
+      "rewardXP": 20,
+      "rewardCoin": 150,
+      "audioKey": ""
+    },
+    {
+      "id": "VIII-HIW-001",
+      "grade": 8,
+      "category": "hiwar",
+      "topic": "Fi Al-Madrasah",
+      "difficulty": "medium",
+      "question": "مَاذَا تَدْرُسُ؟",
+      "instruction": "Pilih jawaban yang sesuai.",
+      "options": [
+        "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ",
+        "اسْمِي أَحْمَدُ",
+        "أَنَا مِنْ جَاكَرْتَا",
+        "السَّلَامُ عَلَيْكُمْ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pertanyaan menanyakan pelajaran yang dipelajari.",
+      "rewardXP": 20,
+      "rewardCoin": 150,
+      "audioKey": ""
+    },
+    {
+      "id": "IX-MUF-001",
+      "grade": 9,
+      "category": "mufradat",
+      "topic": "As-Sihhah",
+      "difficulty": "medium",
+      "question": "مَا مَعْنَى الْمُسْتَشْفَى؟",
+      "instruction": "Pilih arti yang benar.",
+      "options": [
+        "Pasar",
+        "Rumah sakit",
+        "Perpustakaan",
+        "Terminal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "الْمُسْتَشْفَى berarti rumah sakit.",
+      "rewardXP": 20,
+      "rewardCoin": 150,
+      "audioKey": ""
+    },
+    {
+      "id": "IX-QAW-001",
+      "grade": 9,
+      "category": "qawaid",
+      "topic": "Mubtada Khabar",
+      "difficulty": "hard",
+      "question": "Dalam kalimat الطَّالِبُ مُجْتَهِدٌ, kata مُجْتَهِدٌ berfungsi sebagai ...",
+      "instruction": "Pilih fungsi kata yang tepat.",
+      "options": [
+        "Mubtada",
+        "Khabar",
+        "Fi'il",
+        "Huruf jar"
+      ],
+      "correctAnswer": 1,
+      "explanation": "مُجْتَهِدٌ adalah khabar yang menerangkan الطَّالِبُ.",
+      "rewardXP": 30,
+      "rewardCoin": 200,
+      "audioKey": ""
+    },
+    {
+      "id": "IX-QIR-001",
+      "grade": 9,
+      "category": "qiraah",
+      "topic": "Ar-Rihlah",
+      "difficulty": "hard",
+      "question": "سَافَرَ عَلِيٌّ إِلَى بَانْدُونْجَ فِي يَوْمِ الْجُمُعَةِ. مَتَى سَافَرَ عَلِيٌّ؟",
+      "instruction": "Baca teks dan jawab pertanyaan.",
+      "options": [
+        "Hari Senin",
+        "Hari Rabu",
+        "Hari Jumat",
+        "Hari Minggu"
+      ],
+      "correctAnswer": 2,
+      "explanation": "فِي يَوْمِ الْجُمُعَةِ berarti pada hari Jumat.",
+      "rewardXP": 30,
+      "rewardCoin": 200,
+      "audioKey": ""
+    },
+    {
+      "id": "IX-HIW-001",
+      "grade": 9,
+      "category": "hiwar",
+      "topic": "Fi As-Suq",
+      "difficulty": "hard",
+      "question": "الْبَائِعُ: كَمْ سِعْرُ هَذَا الْكِتَابِ؟ مَا الرَّدُّ الْمُنَاسِبُ؟",
+      "instruction": "Pilih respons yang sesuai.",
+      "options": [
+        "بِعَشَرَةِ آلَافِ رُوبِيَّةٍ",
+        "أَنَا طَالِبٌ",
+        "فِي الْمَدْرَسَةِ",
+        "صَبَاحُ الْخَيْرِ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pertanyaan menanyakan harga buku.",
+      "rewardXP": 30,
+      "rewardCoin": 200,
+      "audioKey": ""
+    }
+  ]
+}

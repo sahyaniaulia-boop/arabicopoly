@@ -1,0 +1,5 @@
+Arabicopoly Starter Kit
+
+Import Assets/Arabicopoly into a new Unity 6 LTS 3D URP project.
+Then use menu Arabicopoly > Create Prototype Scene.
+See README-ID.md for full instructions.
